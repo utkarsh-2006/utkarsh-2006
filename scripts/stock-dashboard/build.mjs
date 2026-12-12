@@ -164,9 +164,9 @@ function render(d, stamp) {
 <clipPath id="av"><circle cx="42" cy="52" r="20"/></clipPath><clipPath id="st"><rect x="20" y="394" width="${W - 40}" height="26"/></clipPath></defs>
 <image href="data:image/jpeg;base64,${avatar}" x="22" y="32" width="40" height="40" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
 <circle cx="42" cy="52" r="20" fill="none" stroke="${C.track}" stroke-width="1.5"/>
-<text x="76" y="52" font-size="25" font-weight="800" fill="${C.text}">$${esc(ticker(user.login).slice(0, 5))}</text>
-<rect x="190" y="35" width="124" height="22" rx="11" fill="#1a2b31" stroke="#25424a"/>
-<text x="252" y="50" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="1" fill="#9db4bd">SECTOR · ${esc(langs[0][0].toUpperCase())}</text>
+<text x="76" y="52" font-size="25" font-weight="800" fill="${C.text}">$${esc(user.login.replace(/[^a-z]/gi, "").toUpperCase())}</text>
+<rect x="226" y="35" width="124" height="22" rx="11" fill="#1a2b31" stroke="#25424a"/>
+<text x="288" y="50" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="1" fill="#9db4bd">SECTOR · ${esc(langs[0][0].toUpperCase())}</text>
 <text x="76" y="76" font-size="12" fill="${C.mute}">${esc(user.name || user.login)} · GitHub · headline = contributions in the last 30 days</text>
 <text x="${W - 20}" y="24" text-anchor="end" font-family="${MONO}" font-size="9.5" letter-spacing="1.4" fill="${C.dim}">30D CONTRIBUTIONS</text>
 <text x="${W - 20}" y="58" text-anchor="end" font-size="33" font-weight="800" fill="${C.text}">${headline}</text>
