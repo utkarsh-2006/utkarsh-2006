@@ -1,4 +1,4 @@
-<p><img src="assets/stock/header.svg" alt="$UTKAR — candlestick chart of weekly GitHub contribution activity" width="840"></p>
+<p><img src="assets/stock/header.svg" alt="$UTKARSH — candlestick chart of weekly GitHub contribution activity" width="840"></p>
 
 <p><img src="assets/stock/profile.svg" alt="Company profile: K Utkarsh Sai Sidhardh" width="840"></p>
 
