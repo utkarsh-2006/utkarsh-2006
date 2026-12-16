@@ -167,16 +167,14 @@ function render(d, stamp) {
 <text x="76" y="52" font-size="25" font-weight="800" fill="${C.text}">$${esc(user.login.replace(/[^a-z]/gi, "").toUpperCase())}</text>
 <rect x="226" y="35" width="124" height="22" rx="11" fill="#1a2b31" stroke="#25424a"/>
 <text x="288" y="50" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="1" fill="#9db4bd">SECTOR · ${esc(langs[0][0].toUpperCase())}</text>
-<text x="76" y="76" font-size="12" fill="${C.mute}">${esc(user.name || user.login)} · GitHub · headline = contributions in the last 30 days</text>
+<text x="76" y="76" font-size="12" fill="${C.mute}">${esc(user.name || user.login)} · GitHub</text>
 <text x="${W - 20}" y="24" text-anchor="end" font-family="${MONO}" font-size="9.5" letter-spacing="1.4" fill="${C.dim}">30D CONTRIBUTIONS</text>
 <text x="${W - 20}" y="58" text-anchor="end" font-size="33" font-weight="800" fill="${C.text}">${headline}</text>
 <text x="${W - 20}" y="78" text-anchor="end" font-family="${MONO}" font-size="11" fill="${chg === null ? C.mute : chg >= 0 ? C.green : C.red}">${chg === null ? "n/a" : `${chg >= 0 ? "▲" : "▼"} ${Math.abs(chg).toFixed(1)}% · 4 weeks`}</text>
 <rect x="${cx0}" y="${cy0}" width="${cx1 - cx0}" height="${cy1 - cy0}" rx="3" fill="url(#cg)"/>${g}
 <text x="${cx0 + 6}" y="${cy1 - 6}" font-family="${MONO}" font-size="8.5" fill="${C.dim}">volume = contributions per week · last ${WEEKS} weeks</text>
-<text x="${cx1 - 6}" y="${cy1 - 6}" text-anchor="end" font-family="${MONO}" font-size="8.5" fill="${C.dim}">gitskins.com</text>
 <line x1="20" x2="${W - 20}" y1="394" y2="394" stroke="${C.sep}"/><line x1="20" x2="${W - 20}" y1="422" y2="422" stroke="${C.sep}"/>
 <g clip-path="url(#st)">${strip}</g>
-<text x="20" y="446" font-size="11" fill="${C.mute}">Not financial advice: a metaphor for GitHub activity, not a share price.</text>
 <text x="${W - 20}" y="446" text-anchor="end" font-family="${MONO}" font-size="9.5" fill="${C.dim}"><!--stamp-->updated ${stamp} UTC<!--/stamp--></text>`);
   }
 
